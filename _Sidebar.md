@@ -15,7 +15,6 @@
      * [Servo Control](Controlling-a-Servo-(Blocks).md)
      * [Sensors](Using-Sensors-(Blocks).md)
      * [Reference Info](Blocks-Reference-Material.md)
-
 * [OnBot Java Tutorial](OnBot-Java-Tutorial)
      * [The FTC Control System](The-FTC-Control-System)
      * [Required Materials](Required-Materials.md)
@@ -29,16 +28,13 @@
      * [Servo Control](Controlling-a-Servo-(OnBot-Java).md)
      * [Sensors](Using-Sensors-(OnBot-Java).md)
      * [Reference Info](OnBot-Java-Reference-Info.md)
-
 * [Android Studio Tutorial](Android-Studio-Tutorial)
-
      * [The FTC Control System](The-FTC-Control-System)
      * [Required Materials](Required-Materials.md)
      * [Android Device](Using-Your-Android-Device.md)
      * [Phone Configuration](Configuring-Your-Android-Devices.md)
      * [REV Hubs](Connecting-Devices-to-a-Control-or-Expansion-Hub.md)
      * [Robot Configuration](Configuring-Your-Hardware.md)
-
      * [Installation](Installing-Android-Studio.md)
      * [Instant Run](Disabling-Android-Studio-Instant-Run.md)
      * [Download Project](Downloading-the-Android-Studio-Project-Folder.md)
@@ -46,7 +42,6 @@
      * [Create Op Mode](Creating-and-Running-an-Op-Mode-(Android-Studio).md)
      * [Servo Control](Controlling-a-Servo-(Android-Studio).md)
      * [Sensors](Using-Sensors-(Android-Studio).md)
-
 2.  [Managing Your Control System](Managing-Your-Control-System)
 * [Control Hub](Managing-a-Control-Hub.md)
 * [Robot Controller (RC)](Managing-a-Smartphone-Robot-Controller.md)
@@ -69,6 +64,8 @@
      * [TensorFlow](TensorFlow-for-Blocks.md)
 
 4.  [Troubleshooting](Troubleshooting)
+
+***
 
 Advanced-Topics.md 3
 Android-Studio-Tutorial.md 1

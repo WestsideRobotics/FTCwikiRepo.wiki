@@ -1,4 +1,4 @@
-1.  [Welcome!](Home)
+**1.**  [**Welcome!**](Home)
 * [The FTC Control System](The-FTC-Control-System)
 * [Choosing a Programming Tool](Choosing-a-Programming-Tool)
 * [Blocks Tutorial](Blocks-Tutorial)
@@ -42,12 +42,14 @@
      * [Create Op Mode](Creating-and-Running-an-Op-Mode-(Android-Studio).md)
      * [Servo Control](Controlling-a-Servo-(Android-Studio).md)
      * [Sensors](Using-Sensors-(Android-Studio).md)
-2.  [Managing Your Control System](Managing-Your-Control-System)
+
+**2.**  [**Control System**](Managing-Your-Control-System)
 * [Control Hub](Managing-a-Control-Hub.md)
 * [Robot Controller (RC)](Managing-a-Smartphone-Robot-Controller.md)
 * [Driver Station (DS)](Managing-a-Smartphone-Driver-Station.md)
 * [Two Expansion Hubs](Using-Two-Expansion-Hubs.md)
-3.  [Advanced Topics](Advanced-Topics)
+
+**3.**  [**Advanced Topics**](Advanced-Topics)
 * [VuMarks](Identifying-Vuforia-VuMarks.md)
 * [I2C Driver](Writing-an-I2C-Driver.md)
 * [Two Expansion Hubs](Using-Two-Expansion-Hubs.md)
@@ -63,7 +65,7 @@
      * [Vuforia](Vuforia-for-Blocks.md)
      * [TensorFlow](TensorFlow-for-Blocks.md)
 
-4.  [Troubleshooting](Troubleshooting)
+**4.**  [**Troubleshooting**](Troubleshooting)
 
 ***
 
@@ -96,7 +98,7 @@ Managing-a-Control-Hub.md 2
 Managing-a-Smartphone-Driver-Station.md 2
 Managing-a-Smartphone-Robot-Controller.md 2
 Managing-Electrostatic-Discharge-Effects.md 3
-Managing-Your-Control-System.md
+Managing-Your-Control-System.md 2
 OnBot-Java-Reference-Info.md 1.3.2
 OnBot-Java-Tutorial.md 1
 Required-Materials.md 1.3

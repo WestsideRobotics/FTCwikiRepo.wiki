@@ -16,22 +16,25 @@
 * [PID Coefficients](Changing-PID-Coefficients.md)
 * [Static Discharge](Managing-Electrostatic-Discharge-Effects.md)
 * [TensorFlow Lite](Using-TensorFlow-Lite-for-Mineral-Detection.md)
+     * [Blocks](Blocks-Sample-TensorFlow-Object-Detection-Op-Mode.md)
+     * [Java](Java-Sample-TensorFlow-Object-Detection-Op-Mode.md)
 * [Control Hub Webcam](Using-an-External-Webcam-with-Control-Hub.md)
 * [Webcam & USB Hub](Using-an-External-UVC-Camera-and-a-Powered-USB-Hub.md)
-
-Using-Computer-Vision-in-FTC.md
-
+* [Computer Vision](Using-Computer-Vision-in-FTC.md)
+     * [Overview](Computer-Vision-Overview.md)
+     * [Vuforia](Vuforia-for-Blocks.md)
+     * [TensorFlow](TensorFlow-for-Blocks.md)
 
 4.  [Troubleshooting](Troubleshooting)
 
 Advanced-Topics.md
 Android-Studio-Tutorial.md 1
 Blocks-Reference-Material.md
-Blocks-Sample-TensorFlow-Object-Detection-Op-Mode.md
+Blocks-Sample-TensorFlow-Object-Detection-Op-Mode.md 3-6
 Blocks-Tutorial.md 1
 Changing-PID-Coefficients.md 3
 Choosing-a-Programming-Tool.md 1
-Computer-Vision-Overview.md
+Computer-Vision-Overview.md 3-9
 Configuring-Your-Android-Devices.md
 Configuring-Your-Hardware.md
 Connecting-a-Laptop-to-the-Program-&-Manage-Network.md
@@ -48,7 +51,7 @@ Home.md
 Identifying-Vuforia-VuMarks.md 3
 Installing-a-Javascript-Enabled-Browser.md
 Installing-Android-Studio.md
-Java-Sample-TensorFlow-Object-Detection-Op-Mode.md
+Java-Sample-TensorFlow-Object-Detection-Op-Mode.md 3-6
 Managing-a-Control-Hub.md 2
 Managing-a-Smartphone-Driver-Station.md 2
 Managing-a-Smartphone-Robot-Controller.md 2
@@ -58,7 +61,7 @@ OnBot-Java-Reference-Info.md
 OnBot-Java-Tutorial.md 1
 Required-Materials.md
 Running-Your-Op-Mode.md
-TensorFlow-for-Blocks.md
+TensorFlow-for-Blocks.md 3-9
 The-FTC-Control-System.md 1
 Troubleshooting.md
 Using-an-External-UVC-Camera-and-a-Powered-USB-Hub.md 3
@@ -70,6 +73,6 @@ Using-Sensors-(OnBot-Java).md
 Using-TensorFlow-Lite-for-Mineral-Detection.md 3
 Using-Two-Expansion-Hubs.md 2 3
 Using-Your-Android-Device.md
-Vuforia-for-Blocks.md
+Vuforia-for-Blocks.md 3-9
 Writing-an-I2C-Driver.md 3
 Writing-an-Op-Mode-with-FTC-Blocks.md

@@ -8,13 +8,13 @@
 * [OnBot Java Tutorial](OnBot-Java-Tutorial)
 * [Android Studio Tutorial](Android-Studio-Tutorial)
 
-### **2.**  [**Managing the System**](Managing-Your-Control-System)
+### 2.  [Managing the System](Managing-Your-Control-System)
 * [Control Hub](Managing-a-Control-Hub)
 * [Robot Controller (RC)](Managing-a-Smartphone-Robot-Controller)
 * [Driver Station (DS)](Managing-a-Smartphone-Driver-Station)
 * [Two Expansion Hubs](Using-Two-Expansion-Hubs)
 
-**3.**  [**Advanced Topics**](Advanced-Topics)
+### **3.**  [**Advanced Topics**](Advanced-Topics)
 * [VuMarks](Identifying-Vuforia-VuMarks)
 * [I2C Driver](Writing-an-I2C-Driver)
 * [Two Expansion Hubs](Using-Two-Expansion-Hubs)
@@ -29,5 +29,4 @@
      * [Overview](Computer-Vision-Overview)
      * [Vuforia Tutorial](Vuforia-for-Blocks)
      * [TensorFlow Tutorial](TensorFlow-for-Blocks)
-
-**4.**  [**Troubleshooting**](Troubleshooting)
+### **4.**  [**Troubleshooting**](Troubleshooting)

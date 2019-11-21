@@ -30,6 +30,7 @@
      * [Vuforia Tutorial](Vuforia-for-Blocks)
      * [TensorFlow Tutorial](TensorFlow-for-Blocks)
 
-### [Troubleshooting](Troubleshooting)<br>
+### [Troubleshooting](Troubleshooting)
+<br>
 
 

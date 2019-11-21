@@ -1,4 +1,4 @@
-**1.**  [**Welcome!**](Home)
+**1.**  [**FTC Wiki Welcome!**](Home)
 * [FTC Control System](The-FTC-Control-System)
 * [Programming Choices](Choosing-a-Programming-Tool)
 * [Blocks Tutorial](Blocks-Tutorial)

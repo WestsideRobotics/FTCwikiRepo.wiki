@@ -8,7 +8,7 @@
 * [OnBot Java Tutorial](OnBot-Java-Tutorial)
 * [Android Studio Tutorial](Android-Studio-Tutorial)
 
-**2.**  [**FTC Control System**](Managing-Your-Control-System)
+**2.**  [**Control System Management**](Managing-Your-Control-System)
 * [Control Hub](Managing-a-Control-Hub)
 * [Robot Controller (RC)](Managing-a-Smartphone-Robot-Controller)
 * [Driver Station (DS)](Managing-a-Smartphone-Driver-Station)

@@ -41,5 +41,5 @@ Teams who are participating in the _FIRST_ Tech Challenge have a variety of prog
 
 ---
 
-### <i>Next page in this tutorial: [Required Materials](Required-Materials).</i>
+### <i>Next in this tutorial: [Required Materials](Required-Materials).  Or, [FTC Wiki home](Home).</i>
 

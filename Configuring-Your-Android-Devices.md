@@ -122,4 +122,4 @@ Note that it will take an estimated 10 minutes to complete this task.
 
 ---
 
-### <i>Next in this tutorial: [Connecting Device -to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub).</i>
+### <i>Next in this tutorial: [Connecting Devices to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub).</i>

@@ -19,3 +19,8 @@ This wiki contains tutorials that demonstrate how to configure, program, and ope
 | If you are using a smartphone as your Robot Controller, you will need a USB Type A male to type mini-B male cable. <br/><br/>Control Hub users do not need this cable. | [[/images/Required-Materials/USBTypeACable.jpg]] |
 |  If you are using a smartphone as your Robot Controller, you will need two (2) micro USB OTG adapters. <br/><br/>If you are using a Control Hub as your Robot Controller, you will need one (1) micro USB OTG adapter. | [[/images/Required-Materials/OTGAdapter.jpg]] [[/images/Required-Materials/OTGAdapter.jpg]]|
 | Logitech F310 USB Gamepad. | [[/images/Required-Materials/LogitechF310.jpg]] |
+
+---
+
+### <i>Next in this tutorial: [Using Your Android Device](Using-Your-Android-Device).</i>
+

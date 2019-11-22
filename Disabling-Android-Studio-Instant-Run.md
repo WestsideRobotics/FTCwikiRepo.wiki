@@ -16,3 +16,7 @@ On the left hand side of the Settings window, there should be a category called 
 The Google Android Developer website has additional information about Instant Run.  It also has instructions on how to disable this feature:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[https://developer.android.com/studio/run/index.html#disable-ir](https://developer.android.com/studio/run/index.html#disable-ir)
+
+---
+
+### <i>Next in this tutorial: [Downloading the Android Studio Project Folder](Downloading-the-Android-Studio-Project-Folder).</i>

@@ -119,3 +119,7 @@ Note that it will take an estimated 10 minutes to complete this task.
 | 10. When the Driver Station returns to its main <br/>screen, the first time you attempt to connect to the <br/>Robot Controller a prompt should appear on the Robot Controller screen.<br/><br/>Click on the **ACCEPT** button to accept the connection <br/>request from the Driver Station. | [[/images/Configuring-Your-Android-Devices/PairingNewStep10.jpg]] |
 | 11. Verify that the Driver Station screen has <br/>changed and that it now indicates that it is connected to the Robot Controller.<br/><br/>The name of the Robot Controller’s remote network <br/>(“9999-C-RC” in this example) should be displayed in the <br/>Network field on the Driver Station. | [[/images/Configuring-Your-Android-Devices/PairingNewStep11.jpg]] |
 | 12. Verify that the Robot Controller screen has <br/>changed and that it now indicates that it is connected to the Driver Station.<br/><br/>The Network status should read “active, connected” on the Robot Controller’s main screen. | [[/images/Configuring-Your-Android-Devices/PairingNewStep12.jpg]] |
+
+---
+
+### <i>Next in this tutorial: [Connecting Device -to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub).</i>

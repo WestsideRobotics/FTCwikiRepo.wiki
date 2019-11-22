@@ -66,3 +66,7 @@ Note that it will take an estimated 2.5 minutes to complete this task.
 | ---- |
 | 1. Connect the one end of the 4-pin JST PH cable to the REV Robotics Touch sensor. <br/><br/><p align="center">[[/images/Connecting-Devices-to-a-Control-or-Expansion-Hub/TouchSensorStep1.jpg]] </p> |
 | 2. Plug the other end of the 4-pin JST PH cable to digital I/O port labeled “0-1” on the Hub.<br/><br/><p align="center">[[/images/Connecting-Devices-to-a-Control-or-Expansion-Hub/TouchSensorStep2.jpg]]</p> |
+
+---
+
+### <i>Next in this tutorial: [Configuring Your Hardware](Configuring-Your-Hardware).</i>

@@ -12,3 +12,7 @@ Note that you will need an estimated 10 minutes to complete this task.
 | 6. Press the INIT button to initialize your op mode.<br/><br/><p align="center">[[/images/Running-Your-Op-Mode/RunningOpModeStep6.jpg]]</p> |
 | 7. Push the Start button (designated by the triangular-shaped symbol) to start the op mode run.<br/><br/><p align="center">[[/images/Running-Your-Op-Mode/RunningOpModeStep7.jpg]]</p> |
 | 8. Use the left joystick of the gamepad to control the operation of the DC motor. As you manipulate the left joystick up and down, the target power and the motor power should be displayed in the lower left hand corner of the screen.<br/><br/><p align="center">[[/images/Running-Your-Op-Mode/RunningOpModeStep8.jpg]]</p>If you want to stop your op mode, press the square-shaped Stop button on the Driver Station. |
+
+---
+
+### <i>Next in this tutorial: [Controlling a Servo (Blocks)](Controlling-a-Servo-(Blocks)).</i>

@@ -13,3 +13,7 @@ In order to be able to use the Android Studio tools to install apps onto your ph
 When you first connect a phone to your computer with Android Studio running, the phone might prompt you if it is OK to allow the computer to have USB debugging access to the phone.  If this happens, make sure that you check the “Always allow from this computer” option and hit the OK button to allow USB debugging.
 
 <p align="center">[[/images/Enabling-Developer-Options/AllowUSBDebugging.jpg]]<p>
+
+---
+
+### <i>Next in this tutorial: [Creating and Running an Op Mode (Android Studio)](Creating-and-Running-an-Op-Mode-(Android-Studio)).</i>

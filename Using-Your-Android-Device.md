@@ -48,4 +48,4 @@ If you are using a device with Android Nougat (7.x) or newer, you can display th
 
 ---
 
-### <i>Next in this tutorial: [Configuring-Your-Android-Devices](Configuring-Your-Android-Devices).</i>
+### <i>Next in this tutorial: [Configuring Your Android Devices](Configuring-Your-Android-Devices).</i>

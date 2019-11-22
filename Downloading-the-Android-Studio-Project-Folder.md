@@ -54,3 +54,7 @@ Android Studio should prompt you to select the project folder that you would lik
 In the figure above the project folder called “SkyStone-5.0” is selected to be imported into Android Studio.  It might take Android Studio several minutes to import the project.  Once the project has been successfully imported, the screen should look similar to the one depicted in the image below.
 
 <p align="center">[[/images/Downloading-the-Android-Studio-Project/SuccessfullyImported.jpg]]<p>
+
+---
+
+### <i>Next in this tutorial: [Enabling Developer Options](Enabling-Developer-Options).</i>

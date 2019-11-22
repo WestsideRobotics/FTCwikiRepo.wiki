@@ -28,3 +28,7 @@ Accept the license terms and then push the blue “DOWNLOAD ANDROID STUDIO” bu
 <p align="center">[[/images/Installing-Android-Studio/AndroidStudioWelcomeSetup.jpg]]<p>
 
 Once the setup package has downloaded, launch the application and follow the on-screen instructions to install Android Studio.
+
+---
+
+### <i>Next in the tutorial: [Disabling Android Studio Instant Run](Disabling-Android-Studio-Instant-Run).</i>

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### Welcome to the FTC Control System Online Documentation!
 
 This wiki provides information about using the _FIRST_ Tech Challenge (FTC) control system. It is a "living document" and is intended to be a central repository for information on how to configure, program, operate, and troubleshoot the FTC control system.
@@ -22,3 +23,6 @@ For additional information about using the _FIRST_ Tech Challenge control system
 Also, if you have questions regarding the control system, please visit the _FIRST_ Tech Challenge online technology forum:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://ftcforum.firstinspires.org/forum/ftc-technology
+=======
+Welcome to the FTCwikiRepo wiki!
+>>>>>>> 95e3d0a159721fbbe318281b24823bd92bd20ab7

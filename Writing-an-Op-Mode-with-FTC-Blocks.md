@@ -128,7 +128,10 @@ Note it will take an estimated 1 minute to complete this task.
 | ---- |
 | 1. Press the Android back arrow to exit the Program & Manage screen.  You need to exit the Program & Manage screen before you can run your op mode.<br/><br/><p align="center">[[/images/Writing-an-Op-Mode-with-FTC-Blocks/ExitingProgrammingModeStep1ControlHub.jpg]]</p> |
 
-Congratulations! You wrote your first op mode using the FTC Blocks Programming Tool!  You will learn how to run your op mode in the the section entitled [Running Your Op Mode](Running-Your-Op-Mode).
+Congratulations! You wrote your first op mode using the FTC Blocks Programming Tool!  You will learn how to run your op mode in the next section entitled [Running Your Op Mode](Running-Your-Op-Mode).
 
+---
+
+### <i>Next in this tutorial: [Running Your Op Mode](Running-Your-Op-Mode).</i>
 
 

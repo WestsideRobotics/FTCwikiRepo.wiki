@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 ![FTC Logo](https://www.firstinspires.org/sites/default/files/uploads/resource_library/brand/FIRSTTech_iconHorz_RGB.jpg)
 
@@ -34,3 +35,6 @@
 <br>
 
 
+=======
+[![](https://www.firstinspires.org/sites/default/files/uploads/resource_library/brand/FIRST_AcronymDefinition_RGB.jpg)](Home)
+>>>>>>> 1e1a20c769dcc6713247f99d4cf21a618de025eb

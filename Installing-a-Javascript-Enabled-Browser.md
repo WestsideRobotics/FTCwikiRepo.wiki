@@ -12,5 +12,5 @@ Note that it will take an estimated 15 minutes (depending on the speed of your I
 
 ---
 
-### <i>Next in the tutorial: [Connecting a Laptop to the Program & Manage Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network).</i>
+### <i>Next in this tutorial: [Connecting a Laptop to the Program & Manage Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network).</i>
 

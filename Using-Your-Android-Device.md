@@ -45,3 +45,7 @@ Tapping on this button will launch the _Android App Drawer_.  The App Drawer dis
 If you are using a device with Android Nougat (7.x) or newer, you can display the available apps by simply swiping upwards from the bottom of the touchscreen.  Newer versions of Android no longer have the _App Drawer_ feature.
 
 <p align="center">[[/images/Using-Your-Android-Device/nougat_apps.png]]<p>
+
+---
+
+### <i>Next in this tutorial: [Configuring-Your-Android-Devices](Configuring-Your-Android-Devices).</i>

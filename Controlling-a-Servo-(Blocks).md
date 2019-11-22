@@ -53,3 +53,7 @@ Note that it will take an estimated 20 minutes to complete this task.
 | 25. Save your op mode and verify that it was saved successfully to the Robot Controller.<br/><br/><p align="center">[[/images/Controlling-a-Servo-(Blocks)/ControlServoStep25ControlHub.jpg]]</p> |
 | 26. Follow the procedure outlined in the section titled [Running Your Op Mode](https://github.com/ftctechnh/ftc_app/wiki/Running-Your-Op-Mode) to run your updated op mode. Also, make sure that your gamepad is designated as User #1 before running your op mode.<br/><br/><p align="center">[[/images/Controlling-a-Servo-(Blocks)/ControlServoStep26ControlHub.jpg]]</p>You should now be able to control the servo position with the colored buttons.  The servo position should be displayed on the Driver Station. |
 
+---
+
+### <i>Next in this tutorial: [Using Sensors (Blocks)](Using-Sensors-(Blocks)).</i>
+

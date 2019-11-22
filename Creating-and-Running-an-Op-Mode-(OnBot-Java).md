@@ -303,3 +303,7 @@ Select, initialize and run your “MyFIRSTJavaOpMode” op mode.  It is importan
 If you configured your gamepad properly, then the left joystick should control the motion of the motor.  As you run your op mode, be careful and make sure you do not get anything caught in the turning motor.  Note that the User #1 gamepad icon should highlight green each time you move the joystick.  Also note that the target power and actual motor power values should be displayed in the telemetry area on the Driver Station.
 
 <p align="center">[[/images/Creating-and-Running-an-Op-Mode-(OnBot-Java)/OnBotDoc_RunOpModeDCMotor.jpg]]</p>
+
+---
+
+### <i>Next in this tutorial: [Controlling a Servo (OnBot Java)](Controlling-a-Servo-(OnBot-Java)).</i>

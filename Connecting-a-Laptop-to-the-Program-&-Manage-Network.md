@@ -21,3 +21,9 @@ If you cannot see your Programming Mode wireless network in the list of availabl
 2.	Is your Windows laptop updated with the most current system updates and service packs?  Older versions of Windows 8 and 10, for example, had issues that could prevent the laptop from displaying the Program & Manage wireless network in the list of available networks.
 
 If you are still having issues with connecting the laptop to the Robot Controller, visit [Troubleshooting](Troubleshooting) section of this wiki for instructions on [how to manually connect to the Program & Manage wireless network](Troubleshooting#manually-connecting-to-the-blocks-programming-mode-wi-fi-network) with a Windows 10 laptop.
+
+---
+
+### <i>Next in the Blocks tutorial: [Writing an Op Mode with FTC Blocks](Writing-an-Op-Mode-with-FTC-Blocks).</i>
+
+### <i>Next in the OnBot Java tutorial: [Creating and Running an Op Mode (OnBot Java)](Creating-and-Running-an-Op-Mode-(OnBot-Java)).</i>

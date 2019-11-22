@@ -1,5 +1,5 @@
 
-[![](https://www.firstinspires.org/sites/default/files/uploads/resource_library/brand/FIRSTTech_iconHorz_RGB.jpg)](https://ftcforum.firstinspires.org/)
+[![](images/Home/FIRSTTech_iconHorz_RGB.jpg)](https://ftcforum.firstinspires.org/)
 
 ### [FTC Wiki Welcome!](Home)
 * [FTC Control System](The-FTC-Control-System)

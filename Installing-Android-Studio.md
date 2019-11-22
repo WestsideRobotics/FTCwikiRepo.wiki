@@ -31,4 +31,4 @@ Once the setup package has downloaded, launch the application and follow the on-
 
 ---
 
-### <i>Next in the tutorial: [Disabling Android Studio Instant Run](Disabling-Android-Studio-Instant-Run).</i>
+### <i>Next in this tutorial: [Disabling Android Studio Instant Run](Disabling-Android-Studio-Instant-Run).</i>

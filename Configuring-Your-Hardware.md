@@ -82,3 +82,9 @@ Once you have configured your hardware, you must save the information to the con
 | 5. Press the **OK** button to save your configuration information using that file name.<br/><br/><p align="center">[[/images/Configuring-Your-Hardware/SavingConfigurationInformationNewStep5.jpg]]</p> |
 | 6. After the configuration file has been saved, touch the Android back-arrow button to return to the main screen of the app.<br/><br/><p align="center">[[/images/Configuring-Your-Hardware/SavingConfigurationInformationNewStep6.jpg]]</p> |
 | 7. Verify that the configuration file is the active configuration file on the main Driver Station screen.<br/><br/><p align="center">[[/images/Configuring-Your-Hardware/SavingConfigurationInformationNewStep7.jpg]]</p> |
+
+---
+
+### <i>Next in the Blocks and OnBot Java tutorials: [Installing a Javascript Enabled Browser](Installing-a-Javascript-Enabled-Browser).</i>
+
+### <i>Next in the Android Studio tutorial: [Installing Android Studio](Installing-Android-Studio).</i>

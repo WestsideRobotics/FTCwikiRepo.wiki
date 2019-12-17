@@ -1,3 +1,6 @@
+
+[comment 2019-12-17]: # (This original standalone version supports legacy/external links.  One or more other versions are part of the programming tutorials, with navigation links and filename suffix BL, OB or AS as applicable.)
+
 ### About the _FIRST_ Tech Challenge
 The _FIRST_ Tech Challenge seeks to inspire youth to become the next generation of STEM leaders and innovators through participation in mentor-guided robotics competition.  Teams who participate in the _FIRST_ Tech Challenge must build a robot that performs a variety of tasks.  The tasks vary from season to season, and are based on a set of game rules that are published at the start of each season. The more tasks that a robot can complete, the more points a team will earn.
 

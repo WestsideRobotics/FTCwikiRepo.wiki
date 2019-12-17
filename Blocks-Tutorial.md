@@ -10,7 +10,7 @@ _FIRST_ recommends getting starting with Blocks, even if you are an experienced 
 ### Table of Contents
 
 1. Introduction
-    * [The FTC Control System](/Blocks-Tutorial-folder/The-FTC-Control-System)
+    * [The FTC Control System](The-FTC-Control-System-(Blocks))
     * [Required Materials](Required-Materials-(Blocks))
     * [Using Your Android Device](Using-Your-Android-Device-(Blocks))
 2. Configuring Your Hardware

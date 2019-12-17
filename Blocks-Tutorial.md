@@ -10,16 +10,16 @@ _FIRST_ recommends getting starting with Blocks, even if you are an experienced 
 ### Table of Contents
 
 1. Introduction
-    * [The FTC Control System](The-FTC-Control-System-BL)
-    * [Required Materials](Required-Materials)
-    * [Using Your Android Device](Using-Your-Android-Device)
+    * [The FTC Control System](The-FTC-Control-System-(Blocks))
+    * [Required Materials](Required-Materials-(Blocks))
+    * [Using Your Android Device](Using-Your-Android-Device-(Blocks))
 2. Configuring Your Hardware
-    * [Configuring Your Android Devices](Configuring-Your-Android-Devices)
-    * [Connecting Devices to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub)
-    * [Configuring Your Hardware](Configuring-Your-Hardware)
+    * [Configuring Your Android Devices](Configuring-Your-Android-Devices-(Blocks))
+    * [Connecting Devices to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub-(Blocks))
+    * [Configuring Your Hardware](Configuring-Your-Hardware-(Blocks))
 3. Connecting to the Program & Manage Server
-    * [Installing a Javascript Enabled Browser](Installing-a-Javascript-Enabled-Browser)
-    * [Connecting a Laptop to Program & Manage Wi-Fi Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network)
+    * [Installing a Javascript Enabled Browser](Installing-a-Javascript-Enabled-Browser-(Blocks))
+    * [Connecting a Laptop to Program & Manage Wi-Fi Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network-(Blocks))
 4. Writing an Op Mode
     * [Creating an Op Mode](Writing-an-Op-Mode-with-FTC-Blocks)
     * [Running an Op Mode](Running-Your-Op-Mode)

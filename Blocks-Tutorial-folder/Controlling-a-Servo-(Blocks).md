@@ -1,7 +1,3 @@
-
-[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
-
-
 In the section titled [Writing an Op Mode with FTC Blocks](Writing-an-Op-Mode-with-FTC-Blocks) you learned how to use the FTC Blocks Programming Tool to write an op mode that controls a 12V DC motor.  In this section, you will learn how to write an op mode that controls a servo motor.
 
 ### What is a Servo Motor?

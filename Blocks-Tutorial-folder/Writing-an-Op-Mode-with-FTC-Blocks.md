@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 ### What’s an Op Mode?
 During a typical _FIRST_ Tech Challenge match, a team’s robot must perform a variety of tasks to score points.  For example, a team might want their robot to follow a white line on the competition floor and then score a game element into a goal autonomously during a match.  Teams write programs called _op modes_ (which stands for “operational modes”) to specify the behavior for their robot.  These op modes run on the Robot Controller after being selected on the Driver Station.
 
@@ -132,6 +136,5 @@ Congratulations! You wrote your first op mode using the FTC Blocks Programming T
 
 ---
 
-### <i>Next in this tutorial: [Running Your Op Mode](Running-Your-Op-Mode).</i>
-
+<p align="center"><i> [[<< Previous: Connecting a Laptop|Connecting-a-Laptop-to-the-Program-and-Manage-Network-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Running Your Op Mode >>|Running-Your-Op-Mode-(Blocks)]]</i></p>
 

@@ -16,6 +16,6 @@ Note that it will take an estimated 15 minutes (depending on the speed of your I
 
 ---
 
-<p align="center"><i> [[<< Previous: Configuring Hardware|Configuring-Your-Hardware-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Connecting a Laptop >>|Connecting-a-Laptop-to-the-Program-\&amp;-Manage-Network-(Blocks)]]</i></p>
+<p align="center"><i> [[<< Previous: Configuring Hardware|Configuring-Your-Hardware-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [Next: Connecting a Laptop >>](Connecting-a-Laptop-to-the-Program-&-Manage-Network-(Blocks))</i></p>
 
 

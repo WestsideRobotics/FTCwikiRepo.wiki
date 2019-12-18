@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This original standalone version supports legacy/external links.  One or more other versions are part of the programming tutorials, with navigation links and filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.)
+
+
 ### Before You Begin...
 Before you can communicate with the motor, servo and sensors that are connected to the Control Hub or Expansion Hub, you first must create a configuration file on your Robot Controller, so that the Robot Controller will know what hardware is available on the Control Hub's or Expansion Hub's external ports.
 

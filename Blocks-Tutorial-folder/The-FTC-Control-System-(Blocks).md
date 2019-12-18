@@ -44,6 +44,6 @@ Teams who are participating in the _FIRST_ Tech Challenge have a variety of prog
 
 ---
 
-<p align="center">
-&bull; [Blocks Tutorial](Blocks-Tutorial) &bull; [Next: Required Materials >>](Required-Materials-(Blocks))</p>
+<div align="center">
+&bull; [Blocks Tutorial](Blocks-Tutorial) &bull; [Next: Required Materials >>](Required-Materials-(Blocks))</div>
 

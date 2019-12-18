@@ -26,5 +26,5 @@ This wiki contains tutorials that demonstrate how to configure, program, and ope
 
 ---
 
-<p align="center"><i> [[<< **Previous:** Required Materials|Required-Materials-(Blocks)]] &bull; [[**Blocks Tutorial**|Blocks-Tutorial]] &bull; [[**Next:** Using Your Android Device >>|Using-Your-Android-Device-(Blocks)]]</i></p>
+<p align="center"><i> [[<< <b>Previous:</b> Required Materials|Required-Materials-(Blocks)]] &bull; [[<b>Blocks Tutorial</b>|Blocks-Tutorial]] &bull; [[<b>Next:</b> Using Your Android Device >>|Using-Your-Android-Device-(Blocks)]]</i></p>
 

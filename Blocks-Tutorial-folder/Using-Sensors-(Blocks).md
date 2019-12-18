@@ -51,5 +51,5 @@ Note that it will take an estimated 15 minutes to complete this task.
 
 ---
 
-<p align="center"><i> [[<< Previous: Controlling a Servo|Controlling-a-Servo-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Reference Material >>|Blocks-Reference-Material]]</i></p>
+<p align="center"><i> [[&laquo; Previous: Controlling a Servo|Controlling-a-Servo-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Reference Material &raquo;|Blocks-Reference-Material]]</i></p>
 

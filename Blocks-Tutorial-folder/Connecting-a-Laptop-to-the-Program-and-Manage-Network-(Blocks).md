@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 ### Connecting Your Laptop to the Program & Manage Network
 In order to write an Op Mode, you will need to connect your programming laptop to the Program & Manage Wi-Fi network. The Program & Manage Wi-Fi network is a wireless network created by your Robot Controller.  Before you begin this exercise, please make sure that your Windows laptop has the most current service pack and system update from Microsoft installed.
 
@@ -24,6 +28,5 @@ If you are still having issues with connecting the laptop to the Robot Controlle
 
 ---
 
-### <i>Next in the Blocks tutorial: [Writing an Op Mode with FTC Blocks](Writing-an-Op-Mode-with-FTC-Blocks).</i>
+<p align="center"><i> [[<< Previous: Installing a Browser|Installing-a-Javascript-Enabled-Browser-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Creating an Op Mode >>|Writing-an-Op-Mode-with-FTC-Blocks]]</i></p>
 
-### <i>Next in the OnBot Java tutorial: [Creating and Running an Op Mode (OnBot Java)](Creating-and-Running-an-Op-Mode-(OnBot-Java)).</i>

@@ -1,7 +1,3 @@
-
-[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
-
-
 ### Blocks Reference Manual
 As you start to write more complicated op modes, you will need to use more features of the FIRST Tech Challenge software development kit (SDK).  Bruce Schafer of the Oregon Robotics Tournament & Outreach Program (ORTOP) created a useful reference document that describes the programming blocks that are available with the FTC Blocks Programming Tool:
 

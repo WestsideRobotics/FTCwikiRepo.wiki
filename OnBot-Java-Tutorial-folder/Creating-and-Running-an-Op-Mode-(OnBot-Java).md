@@ -306,4 +306,5 @@ If you configured your gamepad properly, then the left joystick should control t
 
 ---
 
-### <i>Next in this tutorial: [Controlling a Servo (OnBot Java)](Controlling-a-Servo-(OnBot-Java)).</i>
+<p align="center"><i> [[<< Previous: Connecting a Laptop|Connecting-a-Laptop-to-the-Program-and-Manage-Network-(OnBot-Java)]] &bull; [[OnBot Java Tutorial|OnBot-Java-Tutorial]] &bull; [[Next: Controlling a Servo >>|Controlling-a-Servo-(OnBot-Java)]]</i></p>
+

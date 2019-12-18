@@ -126,5 +126,5 @@ Note that it will take an estimated 10 minutes to complete this task.
 
 ---
 
-<p align="center"><i> [[<< Previous: Using Your Android Device|Using-Your-Android-Device-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Connecting Devices to a Control or Expansion Hub >>|Connecting-Devices-to-a-Control-or-Expansion-Hub-(Blocks)]]</i></p>
+<p align="center"><i> [[<< Previous: Using Your Android Device|Using-Your-Android-Device-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Connecting to a Hub >>|Connecting-Devices-to-a-Control-or-Expansion-Hub-(Blocks)]]</i></p>
 

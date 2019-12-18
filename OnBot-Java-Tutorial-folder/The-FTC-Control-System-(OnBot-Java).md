@@ -45,5 +45,5 @@ Teams who are participating in the _FIRST_ Tech Challenge have a variety of prog
 
 ---
 
-<p align="center"><i> [[OnBot Java Tutorial|On-Bot-Java-Tutorial]] &bull; [[Next: Required Materials >>|Required-Materials-(OnBot-Java)]]</i></p>
+<p align="center"><i> [[OnBot Java Tutorial|OnBot-Java-Tutorial]] &bull; [[Next: Required Materials >>|Required-Materials-(OnBot-Java)]]</i></p>
 

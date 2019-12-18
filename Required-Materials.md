@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This original standalone version supports legacy/external links.  One or more other versions are part of the programming tutorials, with navigation links and filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.)
+
+
 This wiki contains tutorials that demonstrate how to configure, program, and operate the FTC control system.  In order to complete the tutorials, you will need to have the following materials available: 
 
 | Required Item(s) | Image |

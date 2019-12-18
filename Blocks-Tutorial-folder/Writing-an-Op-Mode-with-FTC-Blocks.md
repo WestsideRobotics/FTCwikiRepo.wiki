@@ -132,5 +132,5 @@ Congratulations! You wrote your first op mode using the FTC Blocks Programming T
 
 ---
 
-<p align="center"><i> [[<< Previous: Connecting a Laptop|Connecting-a-Laptop-to-the-Program-and-Manage-Network-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Running Your Op Mode >>|Running-Your-Op-Mode]]</i></p>
+<p align="center"><i> [[<< Previous: Connecting a Laptop|Connecting-a-Laptop-to-the-Program-and-Manage-Network-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Running an Op Mode >>|Running-Your-Op-Mode]]</i></p>
 

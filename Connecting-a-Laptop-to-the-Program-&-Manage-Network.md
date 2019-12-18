@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This original standalone version supports legacy/external links.  One or more other versions are part of the programming tutorials, with navigation links and filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The ampersand in the filename was changed to 'and'.)
+
+
 ### Connecting Your Laptop to the Program & Manage Network
 In order to write an Op Mode, you will need to connect your programming laptop to the Program & Manage Wi-Fi network. The Program & Manage Wi-Fi network is a wireless network created by your Robot Controller.  Before you begin this exercise, please make sure that your Windows laptop has the most current service pack and system update from Microsoft installed.
 

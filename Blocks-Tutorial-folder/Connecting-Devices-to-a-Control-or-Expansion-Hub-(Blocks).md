@@ -1,6 +1,13 @@
 
 [comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
 
+***
+
+* [Connecting 12V Power](#Connecting-12V-Power-to-the-Hub)
+* [Connecting a DC Motor](#Connecting-a-Motor-to-the-Hub)
+* [Connecting a Servo](#Connecting-a-Servo-to-the-Hub)
+* [Connecting a Color-Distance Sensor](#Connecting-a-Color-Distance-Sensor-to-the-Hub)
+* [Connecting a Touch Sensor](#Connecting-a-Touch-Sensor-to-the-Hub)
 
 This section explains how to connect a motor, a servo, and some sensors to your REV Robotics Control Hub or REV Robotics Expansion Hub.  While the Control Hub differs from the Expansion Hub because of its built in Android device, the layout of the external motor, servo, and sensor ports are identical for the Control Hub and Expansion Hub.
 
@@ -8,7 +15,7 @@ The images in this section use an Expansion Hub to demonstrate how to connect th
 
 When the instructions in this section use the word "Hub", they are referring to a Control Hub or Expansion Hub.
 
-### Connecting 12V Power to the  Hub
+### Connecting 12V Power to the Hub
 The Hub draws power from a 12V rechargeable battery.  For safety reasons, the battery has a 20A fuse built in.  A mechanical switch is used to turn on/turn off the power.
 
 Note that it will take an estimated 5 minutes to complete this task. 

@@ -19,7 +19,7 @@ _FIRST_ recommends getting starting with Blocks, even if you are an experienced 
     * [Configuring Your Hardware](Configuring-Your-Hardware-(Blocks))
 3. Connecting to the Program & Manage Server
     * [Installing a Javascript Enabled Browser](Installing-a-Javascript-Enabled-Browser-(Blocks))
-    * [Connecting a Laptop to Program & Manage Wi-Fi Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network-(Blocks))
+    * [Connecting a Laptop to Program & Manage Wi-Fi Network](Connecting-a-Laptop-to-the-Program-and-Manage-Network-(Blocks))
 4. Writing an Op Mode
     * [Creating an Op Mode](Writing-an-Op-Mode-with-FTC-Blocks)
     * [Running an Op Mode](Running-Your-Op-Mode)

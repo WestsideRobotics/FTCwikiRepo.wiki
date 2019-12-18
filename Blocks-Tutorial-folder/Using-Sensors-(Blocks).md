@@ -1,6 +1,4 @@
 
-[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
-
 * [Color-Distance Sensor](#Color-Distance-Sensor)
 * [Touch Sensor](#Touch-Sensor)
 

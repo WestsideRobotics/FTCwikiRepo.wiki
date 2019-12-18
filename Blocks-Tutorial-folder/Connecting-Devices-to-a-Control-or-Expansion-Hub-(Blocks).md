@@ -73,5 +73,5 @@ Note that it will take an estimated 2.5 minutes to complete this task.
 
 ---
 
-<p align="center"><i> [[<< Previous: Configuring Your Android Devices|Configuring-Your-Android-Devices-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Configuring Your Hardware >>|Configuring-Your-Hardware-(Blocks)]]</i></p>
+<p align="center"><i> [[<< Previous: Configuring Android Devices|Configuring-Your-Android-Devices-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Configuring Hardware >>|Configuring-Your-Hardware-(Blocks)]]</i></p>
 

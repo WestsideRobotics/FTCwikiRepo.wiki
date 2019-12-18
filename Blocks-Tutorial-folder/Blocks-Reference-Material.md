@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 ### Blocks Reference Manual
 As you start to write more complicated op modes, you will need to use more features of the FIRST Tech Challenge software development kit (SDK).  Bruce Schafer of the Oregon Robotics Tournament & Outreach Program (ORTOP) created a useful reference document that describes the programming blocks that are available with the FTC Blocks Programming Tool:
 
@@ -19,3 +23,7 @@ The technology forum can be found at the following address:
 ### REV Robotics Expansion Hub Documentation
 
 [REV Robotics Expansion Hub Getting Started Guide](http://www.revrobotics.com/content/docs/REV-31-1153-GS.pdf)
+
+***
+
+<p align="center"><i> [[<< Previous: Using Sensors|Using-Sensors-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]]</i></p>

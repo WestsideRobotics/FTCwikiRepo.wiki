@@ -1,6 +1,10 @@
 
 [comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
 
+* [[Color-Distance Sensor|Using-Sensors-(Blocks)#Color-Distance-Sensor]]
+* [[Touch Sensor|Using-Sensors-(Blocks)#Touch-Sensor]]
+
+***
 
 ### Color-Distance Sensor
 A sensor is a device that lets the Robot Controller get information about its environment.  In this example, you will use a REV Robotics Color-Distance sensor to display range (distance from an object) info to the driver station.

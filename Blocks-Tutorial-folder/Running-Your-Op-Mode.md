@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 If your op mode requires input from a gamepad, then you will need to connect a Logitech F310 gamepad to the Driver Station.  Note that you can have up to two gamepads connected through a USB hub to a Driver Station.  However, in this example, we will only have a solitary gamepad connected.
 
 Note that you will need an estimated 10 minutes to complete this task.
@@ -15,4 +19,5 @@ Note that you will need an estimated 10 minutes to complete this task.
 
 ---
 
-### <i>Next in this tutorial: [Controlling a Servo (Blocks)](Controlling-a-Servo-(Blocks)).</i>
+<p align="center"><i> [[<< Previous: Creating an Op Mode|Writing-an-Op-Mode-with-FTC-Blocks]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Controlling a Servo >>|Controlling-a-Servo-(Blocks)]]</i></p>
+

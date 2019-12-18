@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This original standalone version supports legacy/external links.  One or more other versions are part of the programming tutorials, with navigation links and filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.)
+
+
 ### What Needs to Be Configured for My Control System?
 #### Control Hub Users 
 

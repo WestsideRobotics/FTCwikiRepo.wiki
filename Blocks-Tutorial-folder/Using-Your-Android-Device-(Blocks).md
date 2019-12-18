@@ -51,5 +51,5 @@ If you are using a device with Android Nougat (7.x) or newer, you can display th
 <p align="center">[[/images/Using-Your-Android-Device/nougat_apps.png]]<p>
 
 ---
-<p align="center"><i> [[<< Previous: Required Materials|Required-Materials-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Configuring Your Android Devices >>|Configuring-Your-Android-Devices-(Blocks)]]</i></p>
+<p align="center"><i> [[<< Previous: Required Materials|Required-Materials-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Configuring Android Devices >>|Configuring-Your-Android-Devices-(Blocks)]]</i></p>
 

@@ -16,7 +16,7 @@ The FTC OnBot Java Programming Tool is a text-based programming tool that lets p
     * [Configuring Your Hardware](Configuring-Your-Hardware-(OnBot-Java))
 3. Connecting to the Program & Manage Server
     * [Installing a Javascript Enabled Browser](Installing-a-Javascript-Enabled-Browser-(OnBot-Java))
-    * [Connecting a Laptop to Program & Manage Wi-Fi Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network-(OnBot-Java))
+    * [Connecting a Laptop to Program & Manage Wi-Fi Network](Connecting-a-Laptop-to-the-Program-and-Manage-Network-(OnBot-Java))
 4. Writing an Op Mode
     * [Creating & Running an Op Mode](Creating-and-Running-an-Op-Mode-(OnBot-Java))
     * [Controlling a Servo](Controlling-a-Servo-(OnBot-Java))

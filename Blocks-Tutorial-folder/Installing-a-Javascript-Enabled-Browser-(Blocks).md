@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 In order to be able to program your Robot Controller using the Blocks Programming Tool or the OnBot Java Programming tool, your laptop will need a Javascript-enabled browser.  Both tools are Javascript applications that are served up by the Program and Manage server of the Robot Controller.
 
 The Blocks Programming Tool and the OnBot Java Programming Tool should work with most modern web browsers.  However, _FIRST_ strongly recommends the use of Google Chrome with these tools.  If you would like to use Google Chrome as your browser, you can download it for free from the Google Chrome website.
@@ -12,5 +16,6 @@ Note that it will take an estimated 15 minutes (depending on the speed of your I
 
 ---
 
-### <i>Next in this tutorial: [Connecting a Laptop to the Program & Manage Network](Connecting-a-Laptop-to-the-Program-&-Manage-Network).</i>
+<p align="center"><i> [[<< Previous: Configuring Hardware|Configuring-Your-Hardware-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [Next: Connecting a Laptop >>](Connecting-a-Laptop-to-the-Program-&-Manage-Network-(Blocks))</i></p>
+
 

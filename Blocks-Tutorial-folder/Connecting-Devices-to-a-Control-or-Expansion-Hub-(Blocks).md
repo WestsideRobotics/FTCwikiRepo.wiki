@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 This section explains how to connect a motor, a servo, and some sensors to your REV Robotics Control Hub or REV Robotics Expansion Hub.  While the Control Hub differs from the Expansion Hub because of its built in Android device, the layout of the external motor, servo, and sensor ports are identical for the Control Hub and Expansion Hub.
 
 The images in this section use an Expansion Hub to demonstrate how to connect the devices.  The process, however, is identical for a Control Hub. 
@@ -69,4 +73,5 @@ Note that it will take an estimated 2.5 minutes to complete this task.
 
 ---
 
-### <i>Next in this tutorial: [Configuring Your Hardware](Configuring-Your-Hardware).</i>
+<p align="center"><i> [[<< Previous: Configuring Android Devices|Configuring-Your-Android-Devices-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Configuring Hardware >>|Configuring-Your-Hardware-(Blocks)]]</i></p>
+

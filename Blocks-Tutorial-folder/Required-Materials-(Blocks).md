@@ -26,5 +26,5 @@ This wiki contains tutorials that demonstrate how to configure, program, and ope
 
 ---
 
-<p align="center"><i> [[<< Previous: Required Materials|Required-Materials-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Using Your Android Device >>|Using-Your-Android-Device-(Blocks)]]</i></p>
+<p align="center"><i> [[<< Previous: The FTC Control System|The-FTC-Control-System-(Blocks)]] &bull; [[Blocks Tutorial|Blocks-Tutorial]] &bull; [[Next: Using Your Android Device >>|Using-Your-Android-Device-(Blocks)]]</i></p>
 

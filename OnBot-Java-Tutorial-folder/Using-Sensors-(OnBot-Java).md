@@ -1,3 +1,9 @@
+
+* [Color-Distance Sensor](#Color-Distance-Sensor)
+* [Touch Sensor](#Touch-Sensor)
+
+***
+
 ### Color-Distance Sensor
 A sensor is a device that lets the Robot Controller get information about its environment.  In this example, you will use a REV Robotics Color-Distance sensor to display range (distance from an object) info to the driver station.   
 
@@ -58,4 +64,5 @@ Rebuild your op mode, then reinitialize and restart your op mode.  The op mode s
 
 ---
 
-### <i>Next in this tutorial: [OnBot Java Reference Info](OnBot-Java-Reference-Info).</i>
+<p align="center"><i> [[<< Previous: Controlling a Servo|Controlling-a-Servo-(OnBot-Java)]] &bull; [[OnBot Java Tutorial|OnBot-Java-Tutorial]] &bull; [[Next: Reference Info >>|OnBot-Java-Reference-Info]]</i></p>
+

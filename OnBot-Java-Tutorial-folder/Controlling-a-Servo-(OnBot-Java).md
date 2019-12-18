@@ -56,4 +56,4 @@ After you have modified your op mode, you can build it and then run it.  Verify 
 
 ---
 
-### <i>Next in this tutorial: [Using Sensors (OnBot Java)](Using-Sensors-(OnBot-Java)).</i>
+<p align="center"><i> [[<< Previous: Creating an Op Mode|Creating-and-Running-an-Op-Mode-(OnBot-Java)]] &bull; [[OnBot Java Tutorial|OnBot-Java-Tutorial]] &bull; [[Next: Using Sensors >>|Using-Sensors-(OnBot-Java)]]</i></p>

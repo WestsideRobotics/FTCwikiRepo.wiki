@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This original standalone version supports legacy/external links.  One or more other versions are part of the programming tutorials, with navigation links and filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.)
+
+
 Before you get started with your control system, it is helpful if you familiarize yourself with the basic operation of your Android device. 
 
 ### Unlocking Your Screen

@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 ### Before You Begin...
 Before you can communicate with the motor, servo and sensors that are connected to the Control Hub or Expansion Hub, you first must create a configuration file on your Robot Controller, so that the Robot Controller will know what hardware is available on the Control Hub's or Expansion Hub's external ports.
 
@@ -85,6 +89,5 @@ Once you have configured your hardware, you must save the information to the con
 
 ---
 
-### <i>Next in the Blocks and OnBot Java tutorials: [Installing a Javascript Enabled Browser](Installing-a-Javascript-Enabled-Browser).</i>
 
-### <i>Next in the Android Studio tutorial: [Installing Android Studio](Installing-Android-Studio).</i>
+<p align="center"><i> [[<< Previous: Connecting to a Hub|Connecting-Devices-to-a-Control-or-Expansion Hub-(Android-Studio)]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Installing Android Studio >>|Installing-Android-Studio]]</i></p>

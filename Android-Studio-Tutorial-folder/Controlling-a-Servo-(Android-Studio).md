@@ -56,4 +56,5 @@ After you have modified your op mode, you can build it and then run it.  Verify 
 
 ---
 
-### <i>Next in this tutorial: [Using Sensors (Android Studio)](Using-Sensors-(Android-Studio)).</i>
+<p align="center"><i> [[<< Previous: Creating an Op Mode|Creating-and-Running-an-Op-Mode-(Android-Studio)]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Using Sensors >>|Using-Sensors-(Android-Studio)]]</i></p>
+

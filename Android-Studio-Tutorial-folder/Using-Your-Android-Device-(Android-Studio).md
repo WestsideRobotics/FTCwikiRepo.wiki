@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 Before you get started with your control system, it is helpful if you familiarize yourself with the basic operation of your Android device. 
 
 ### Unlocking Your Screen
@@ -48,4 +52,5 @@ If you are using a device with Android Nougat (7.x) or newer, you can display th
 
 ---
 
-### <i>Next in this tutorial: [Configuring Your Android Devices](Configuring-Your-Android-Devices).</i>
+<p align="center"><i> [[<< Previous: Required Materials|Required-Materials-(Android-Studio)]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Configuring Android Devices >>|Configuring-Your-Android-Devices-(Android-Studio)]]</i></p>
+

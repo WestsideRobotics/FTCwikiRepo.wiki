@@ -19,5 +19,5 @@ The Google Android Developer website has additional information about Instant Ru
 
 ---
 
-<p align="center"><i> [[<< Previous: Installing Android Studio|Downloading-and-Installing-Android-Studio]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Project Folder >>|Downloading-the-Android-Studio-Project-Folder]]</i></p>
+<p align="center"><i> [[<< Previous: Installing Android Studio|Installing-Android-Studio]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Project Folder >>|Downloading-the-Android-Studio-Project-Folder]]</i></p>
 

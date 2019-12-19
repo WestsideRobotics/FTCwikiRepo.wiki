@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 ### About the _FIRST_ Tech Challenge
 The _FIRST_ Tech Challenge seeks to inspire youth to become the next generation of STEM leaders and innovators through participation in mentor-guided robotics competition.  Teams who participate in the _FIRST_ Tech Challenge must build a robot that performs a variety of tasks.  The tasks vary from season to season, and are based on a set of game rules that are published at the start of each season. The more tasks that a robot can complete, the more points a team will earn.
 
@@ -41,5 +45,5 @@ Teams who are participating in the _FIRST_ Tech Challenge have a variety of prog
 
 ---
 
-### <i>Next in this tutorial: [Required Materials](Required-Materials).</i>
+<p align="center"><i> [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Required Materials >>|Required-Materials-(Android-Studio)]]</i></p>
 

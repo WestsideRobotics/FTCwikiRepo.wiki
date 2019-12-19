@@ -57,4 +57,7 @@ In the figure above the project folder called “SkyStone-5.0” is selected to 
 
 ---
 
-### <i>Next in this tutorial: [Enabling Developer Options](Enabling-Developer-Options).</i>
+
+<p align="center"><i> [[<< Previous: Disabling Instant Run|Disabling-Android-Studio-Instant-Run]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Developer Options >>|Enabling-Developer-Options]]</i></p>
+
+

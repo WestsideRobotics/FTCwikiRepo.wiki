@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 This wiki contains tutorials that demonstrate how to configure, program, and operate the FTC control system.  In order to complete the tutorials, you will need to have the following materials available: 
 
 | Required Item(s) | Image |
@@ -22,5 +26,4 @@ This wiki contains tutorials that demonstrate how to configure, program, and ope
 
 ---
 
-### <i>Next in this tutorial: [Using Your Android Device](Using-Your-Android-Device).</i>
-
+<p align="center"><i> [[<< Previous: FTC Control System|The-FTC-Control-System-(Android-Studio)]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Your Android Device >>|Using-Your-Android-Device-(Android-Studio)]]</i></p>

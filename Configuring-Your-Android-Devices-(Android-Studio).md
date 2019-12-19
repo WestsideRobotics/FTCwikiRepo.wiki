@@ -1,3 +1,7 @@
+
+[comment 2019-12-17]: # (This version has navigation links unique to the current tutorial.  When updating, note the wiki contains one or more versions for other tutorials with filename suffix 'Blocks', 'OnBot-Java' or 'Android-Studio' as applicable.  The wiki may also contain an original standalone version to support legacy/external links.)
+
+
 ### What Needs to Be Configured for My Control System?
 #### Control Hub Users 
 
@@ -122,4 +126,4 @@ Note that it will take an estimated 10 minutes to complete this task.
 
 ---
 
-### <i>Next in this tutorial: [Connecting Devices to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub).</i>
+<p align="center"><i> [[<< Previous: Your Android Device|Using-Your-Android-Device-(Android-Studio)]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Connecting to a Hub >>|Connecting-Devices-to-a-Control-or-Expansion-Hub-(Android-Studio)]]</i></p>

@@ -9,7 +9,9 @@ When you create your classes and op modes, you will to create them in the org.fi
 
 The Javadoc reference documentation for the FTC SDK is available online. Visit the following URL to view the FTC SDK documentation:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;https://first-tech-challenge.github.io/SkyStone/doc/javadoc/index.html
+
+[comment 2019-12-18]: # (The link was http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
 
 ### Enabling Auto Import
 The auto import feature of Android Studio is a convenient function that helps save time as you write your op mode.  If you would like to enable this feature, select the Editor->General->Auto Import item from the Android Studio Settings screen.  This will display the editor's auto import settings. 
@@ -321,4 +323,5 @@ If you configured your gamepad properly, then the left joystick should control t
 
 ---
 
-### <i>Next in this tutorial: [Controlling a Servo (Android Studio)](Controlling-a-Servo-(Android-Studio)).</i>
+<p align="center"><i> [[<< Previous: Developer Options|Enabling-Developer-Options]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Controlling a Servo >>|Controlling-a-Servo-(Android-Studio)]]</i></p>
+

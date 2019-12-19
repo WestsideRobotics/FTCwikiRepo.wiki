@@ -1,3 +1,9 @@
+
+* [Color-Distance Sensor](#Color-Distance-Sensor)
+* [Touch Sensor](#Touch-Sensor)
+
+***
+
 ### Color-Distance Sensor
 A sensor is a device that lets the Robot Controller get information about its environment.  In this example, you will use a REV Robotics Color-Distance sensor to display range (distance from an object) info to the driver station.   
 
@@ -55,3 +61,7 @@ telemetry.update();
 ```
 
 Build and install the updated Robot Controller app, then reinitialize and restart your op mode.  The op mode should now display the state of the button (“PRESSED” or “NOT PRESSED”).
+
+***
+
+<p align="center"><i> [[<< Previous: Controlling a Servo|Controlling-a-Servo-(Android-Studio)]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]]</i></p>

@@ -16,4 +16,5 @@ When you first connect a phone to your computer with Android Studio running, the
 
 ---
 
-### <i>Next in this tutorial: [Creating and Running an Op Mode (Android Studio)](Creating-and-Running-an-Op-Mode-(Android-Studio)).</i>
+<p align="center"><i> [[<< Previous: Project Folder|Downloading-the-Android-Studio-Project-Folder]] &bull; [[Android Studio Tutorial|Android-Studio-Tutorial]] &bull; [[Next: Creating an Op Mode >>|Creating-and-Running-an-Op-Mode-(Android-Studio)]]</i></p>
+

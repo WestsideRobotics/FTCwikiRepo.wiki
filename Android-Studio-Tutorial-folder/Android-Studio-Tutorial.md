@@ -7,13 +7,13 @@ Android Studio is an advanced integrated development environment for creating An
 
 ### Table of Contents
 1. Introduction
-    * [The FTC Control System](The-FTC-Control-System)
-    * [Required Materials](Required-Materials)
-    * [Using Your Android Device](Using-Your-Android-Device)
+    * [The FTC Control System](The-FTC-Control-System-(Android-Studio))
+    * [Required Materials](Required-Materials-(Android-Studio))
+    * [Using Your Android Device](Using-Your-Android-Device-(Android-Studio))
 2. Configuring Your Hardware
-    * [Configuring Your Android Devices](Configuring-Your-Android-Devices)
-    * [Connecting Devices to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub)
-    * [Configuring Your Hardware](Configuring-Your-Hardware)
+    * [Configuring Your Android Devices](Configuring-Your-Android-Devices-(Android-Studio))
+    * [Connecting Devices to a Control or Expansion Hub](Connecting-Devices-to-a-Control-or-Expansion-Hub-(Android-Studio))
+    * [Configuring Your Hardware](Configuring-Your-Hardware-(Android-Studio))
 3. Installing Android Studio
     * [Downloading and Installing Android Studio](Installing-Android-Studio)
     * [Disabling Android Studio Instant Run](Disabling-Android-Studio-Instant-Run)

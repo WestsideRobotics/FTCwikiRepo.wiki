@@ -31,9 +31,9 @@ public class ConceptChangePIDF extends LinearOpMode {
     public static final double NEW_P = 2.5;
     public static final double NEW_I = 0.1;
     public static final double NEW_D = 0.2;
-    public static final double NEW_F = 5.0;
-    // These values are for illustration only, and must be
-    // adjusted for each motor based on its planned usage.
+    public static final double NEW_F = 0.5;
+    // These values are for illustration only; they must be set 
+    // and adjusted for each motor based on its planned usage.
 
     public void runOpMode() {
         // Get reference to DC motor.
@@ -56,10 +56,10 @@ public class ConceptChangePIDF extends LinearOpMode {
 
         // display info to user
         while(opModeIsActive()) {
-            telemetry.addData("Runtime", "%.03f", getRuntime());
+            telemetry.addData("Runtime (sec)", "%.01f", getRuntime());
             telemetry.addData("P,I,D,F (orig)", "%.04f, %.04f, %.04f, %.04f",
                     pidfOrig.p, pidfOrig.i, pidfOrig.d, pidfOrig.f);
-            telemetry.addData("P,I,D,F (modified)", "%.04f, %.04f, %.04f", %.04f",
+            telemetry.addData("P,I,D,F (modified)", "%.04f, %.04f, %.04f, %.04f",
                     pidfModified.p, pidfModified.i, pidfModified.d, pidfModified.f);
             telemetry.update();
         }
@@ -89,7 +89,7 @@ import com.qualcomm.robotcore.hardware.PIDFCoefficients;
  * and Hitechnic DC Motor Controllers) do not.
  */
 
-@Autonomous(name="Concept: Change PIDF Controller", group = "Examples")
+@Autonomous(name="Concept: Change PIDF Controller", group = "Concept")
 public class ConceptChangePIDFController extends LinearOpMode {
 
     // our DC motor
@@ -98,9 +98,9 @@ public class ConceptChangePIDFController extends LinearOpMode {
     public static final double NEW_P = 2.5;
     public static final double NEW_I = 0.1;
     public static final double NEW_D = 0.2;
-    public static final double NEW_F = 5.0;
-    // These values are for illustration only, and must be
-    // adjusted for each motor based on its planned usage.
+    public static final double NEW_F = 0.5;
+    // These values are for illustration only; they must be set
+    // and adjusted for each motor based on its planned usage.
 
     public void runOpMode() {
         // get reference to DC motor.
@@ -128,10 +128,10 @@ public class ConceptChangePIDFController extends LinearOpMode {
 
         // Display info to user.
         while(opModeIsActive()) {
-            telemetry.addData("Runtime", "%.03f", getRuntime());
-            telemetry.addData("P,I,D,F (orig)", "%.04f, %.04f, %.04f", %.04f",
+            telemetry.addData("Runtime (sec)", "%.01f", getRuntime());
+            telemetry.addData("P,I,D,F (orig)", "%.04f, %.04f, %.04f, %.04f",
                     pidfOrig.p, pidfOrig.i, pidfOrig.d, pidfOrig.f);
-            telemetry.addData("P,I,D,F (modified)", "%.04f, %.04f, %.04f", %.04f",
+            telemetry.addData("P,I,D,F (modified)", "%.04f, %.04f, %.04f, %.04f",
                     pidfModified.p, pidfModified.i, pidfModified.d, pidfModified.f);
             telemetry.update();
         }

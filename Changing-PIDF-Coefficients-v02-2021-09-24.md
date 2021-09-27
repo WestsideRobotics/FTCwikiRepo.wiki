@@ -139,4 +139,6 @@ public class ConceptChangePIDFController extends LinearOpMode {
 }
 ```
 
-Note: the deprecated Modern Robotics and Hitechnic DC motor controllers do not support adjustable PID or PIDF coefficients.
+Note 1: As of FTC SDK 7.0, the former PID-only methods are still available, but deprecated.
+
+Note 2: the deprecated Modern Robotics and Hitechnic DC motor controllers do not support adjustable PID or PIDF coefficients.
